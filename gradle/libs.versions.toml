@@ -1,0 +1,12 @@
+# Dependency versions.
+[versions]
+agp = "9.5.1"
+kotlin = "2.4.21"
+arcore = "1.57.0"
+
+[libraries]
+arcore = { group = "com.google.ar", name = "core", version.ref = "arcore" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
